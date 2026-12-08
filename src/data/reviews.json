@@ -121,6 +121,28 @@
     "verified": true
   },
   {
+    "id": "trustpilot:6b175549275eae6dcba58ab0",
+    "body": "Very easy to work with, answered all my questions!!!",
+    "rating": 5.0,
+    "author": "JEM",
+    "date": "2026-12-07",
+    "platform": "Trustpilot",
+    "location": "NuggMD",
+    "url": "https://www.trustpilot.com/reviews/6b175549275eae6dcba58ab0",
+    "verified": true
+  },
+  {
+    "id": "trustpilot:6b174547b8bea438beb90f50",
+    "body": "The process was easy to understand.  Appropriate questions are asked, site is very user friendly.",
+    "rating": 5.0,
+    "author": "Robert Thompson",
+    "date": "2026-12-07",
+    "platform": "Trustpilot",
+    "location": "NuggMD",
+    "url": "https://www.trustpilot.com/reviews/6b174547b8bea438beb90f50",
+    "verified": true
+  },
+  {
     "id": "trustpilot:6b15712d178cb2fcb3c03c4b",
     "body": "Sir was very nice and knowledgeable thank you so very much",
     "rating": 5.0,
